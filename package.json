@@ -1,0 +1,27 @@
+{
+  "name": "arabic-chess-club",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\" \"test/**/*.js\" \"*.{js,json}\""
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@vitejs/plugin-react": "6.0.5",
+    "jsdom": "^26.1.0",
+    "prettier": "3.8.2",
+    "vite": "8.2.1",
+    "vitest": "4.1.10"
+  }
+}
